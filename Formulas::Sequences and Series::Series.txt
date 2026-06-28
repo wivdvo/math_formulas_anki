@@ -1,0 +1,4 @@
+Endliche arithmetische Reihe / Finite Arithmetic Series: Summe der ersten \(n\) Glieder / Sum of the first \(n\) terms	\(s_n = \displaystyle\sum_{k=1}^{n} a_k = \dfrac{n}{2} \cdot (a_1 + a_n) = \dfrac{n}{2} \cdot [2 \cdot a_1 + (n - 1) \cdot d]\)
+Endliche geometrische Reihe / Finite Geometric Series: Summe der ersten \(n\) Glieder / Sum of the first \(n\) terms	\(s_n = \displaystyle\sum_{k=1}^{n} b_k = b_1 \cdot \dfrac{q^n - 1}{q - 1}\) &nbsp;&nbsp; mit / with \(q \neq 1\)
+Unendliche geometrische Reihe / Infinite Geometric Series: Konvergenz / Convergence	\(\displaystyle\sum_{n=1}^{\infty} b_n\) ist konvergent / is convergent genau dann, wenn / if and only if \(|q| < 1\)
+Unendliche geometrische Reihe / Infinite Geometric Series: Summe / Sum	\(s = \lim_{n \to \infty} s_n = \dfrac{b_1}{1 - q}\) &nbsp;&nbsp; für / for \(|q| < 1\)

@@ -1,0 +1,4 @@
+Lineare Regressionsfunktion / Linear Regression Function	\(f(x) = k \cdot x + d\)
+Lineare Regression / Linear Regression: Steigung / Slope \(k\)	\(k = \dfrac{\displaystyle\sum_{i=1}^{n} (x_i - \bar{x}) \cdot (y_i - \bar{y})}{\displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2}\)
+Lineare Regression / Linear Regression: Achsenabschnitt / Intercept \(d\)	\(d = \bar{y} - k \cdot \bar{x}\)
+Korrelationskoeffizient nach Pearson / Pearson Correlation Coefficient	\(r = \dfrac{\displaystyle\sum_{i=1}^{n} (x_i - \bar{x}) \cdot (y_i - \bar{y})}{\sqrt{\displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2 \cdot \displaystyle\sum_{i=1}^{n} (y_i - \bar{y})^2}}\)

@@ -1,0 +1,7 @@
+Satz des Pythagoras / Pythagorean Theorem	\(a^2 + b^2 = c^2\)
+Heron'sche Flächenformel / Heron's Formula: Fläche eines Dreiecks / Area of a triangle	\(A = \sqrt{s \cdot (s - a) \cdot (s - b) \cdot (s - c)}\) &nbsp;&nbsp; mit / with \(s = \dfrac{a + b + c}{2}\)
+Gleichseitiges Dreieck / Equilateral Triangle: Fläche und Höhe / Area and height	\(A = \dfrac{a^2}{4} \cdot \sqrt{3}\) &nbsp;&nbsp;&nbsp; \(h = \dfrac{a}{2} \cdot \sqrt{3}\)
+Ähnlichkeit und Strahlensatz / Similarity and Intercept Theorem	\(\dfrac{a}{a_1} = \dfrac{b}{b_1} = \dfrac{c}{c_1}\)
+Kreis / Circle: Fläche und Umfang / Area and circumference	\(A = \pi \cdot r^2 = \dfrac{\pi \cdot d^2}{4}\) &nbsp;&nbsp;&nbsp; \(u = 2 \cdot \pi \cdot r = \pi \cdot d\)
+Kreisbogen / Arc: Bogenlänge / Arc length (\(\alpha\) im Gradmaß / in degrees)	\(b = \pi \cdot r \cdot \dfrac{\alpha}{180°}\)
+Kreissektor / Circular Sector: Fläche / Area (\(\alpha\) im Gradmaß / in degrees)	\(A = \pi \cdot r^2 \cdot \dfrac{\alpha}{360°} = \dfrac{b \cdot r}{2}\)

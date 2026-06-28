@@ -1,0 +1,6 @@
+Kugel / Sphere: Volumen / Volume	\(V = \dfrac{4}{3} \cdot \pi \cdot r^3\)
+Kugel / Sphere: Oberfläche / Surface area	\(O = 4 \cdot \pi \cdot r^2\)
+Drehzylinder / Cylinder: Volumen / Volume	\(V = \pi \cdot r^2 \cdot h\)
+Drehkegel / Cone: Volumen / Volume	\(V = \dfrac{1}{3} \cdot \pi \cdot r^2 \cdot h\)
+Drehkegel / Cone: Mantellinie / Slant height	\(s = \sqrt{h^2 + r^2}\)
+Pyramide / Pyramid: Volumen / Volume	\(V = \dfrac{G \cdot h}{3}\)

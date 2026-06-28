@@ -1,0 +1,13 @@
+Fakultät / Factorial	\(n! = n \cdot (n-1) \cdot \ldots \cdot 1\) &nbsp;&nbsp;&nbsp; \(0! = 1\) &nbsp;&nbsp;&nbsp; \(1! = 1\)
+Binomialkoeffizient / Binomial Coefficient	\(\dbinom{n}{k} = \dfrac{n!}{k! \cdot (n-k)!}\)
+Laplace-Wahrscheinlichkeit / Laplace Probability	\(P(A) = \dfrac{\text{Anzahl der günstigen Ausgänge / favourable outcomes}}{\text{Anzahl der möglichen Ausgänge / possible outcomes}}\)
+Gegenereignis / Complement Rule	\(P(\bar{A}) = 1 - P(A)\)
+Multiplikationsregel / Multiplication Rule (allgemein / general)	\(P(A \cap B) = P(A) \cdot P(B|A) = P(B) \cdot P(A|B)\)
+Multiplikationsregel / Multiplication Rule (unabhängig / independent)	\(P(A \cap B) = P(A) \cdot P(B)\) &nbsp;&nbsp; wenn / if \(A\) und / and \(B\) stochastisch unabhängig / independent
+Additionsregel / Addition Rule (allgemein / general)	\(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)
+Additionsregel / Addition Rule (unvereinbar / mutually exclusive)	\(P(A \cup B) = P(A) + P(B)\) &nbsp;&nbsp; wenn / if \(A\) und / and \(B\) unvereinbar / mutually exclusive
+Bedingte Wahrscheinlichkeit / Conditional Probability	\(P(A|B) = \dfrac{P(A \cap B)}{P(B)}\)
+Satz von Bayes / Bayes' Theorem	\(P(A|B) = \dfrac{P(A) \cdot P(B|A)}{P(B)} = \dfrac{P(A) \cdot P(B|A)}{P(A) \cdot P(B|A) + P(\bar{A}) \cdot P(B|\bar{A})}\)
+Erwartungswert / Expected Value einer diskreten Zufallsvariablen / of a discrete random variable	\(\mu = E(X) = \displaystyle\sum_{i=1}^{n} x_i \cdot P(X = x_i)\)
+Varianz / Variance einer diskreten Zufallsvariablen / of a discrete random variable	\(\sigma^2 = V(X) = \displaystyle\sum_{i=1}^{n} (x_i - \mu)^2 \cdot P(X = x_i)\)
+Standardabweichung / Standard Deviation einer Zufallsvariablen / of a random variable	\(\sigma = \sqrt{V(X)}\)

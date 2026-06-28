@@ -1,0 +1,6 @@
+Arithmetische Folge / Arithmetic Sequence: Differenz / Common Difference \(d\)	\(d = a_{n+1} - a_n\)
+Arithmetische Folge / Arithmetic Sequence: Rekursives Bildungsgesetz / Recursive Formula	\(a_{n+1} = a_n + d\) &nbsp;&nbsp; und Angabe von / and given \(a_1\)
+Arithmetische Folge / Arithmetic Sequence: Explizites Bildungsgesetz / Explicit Formula	\(a_n = a_1 + (n - 1) \cdot d\)
+Geometrische Folge / Geometric Sequence: Quotient / Common Ratio \(q\)	\(q = \dfrac{b_{n+1}}{b_n}\)
+Geometrische Folge / Geometric Sequence: Rekursives Bildungsgesetz / Recursive Formula	\(b_{n+1} = b_n \cdot q\) &nbsp;&nbsp; und Angabe von / and given \(b_1\)
+Geometrische Folge / Geometric Sequence: Explizites Bildungsgesetz / Explicit Formula	\(b_n = b_1 \cdot q^{n-1}\)
