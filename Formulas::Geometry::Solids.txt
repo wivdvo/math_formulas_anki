@@ -1,6 +1,6 @@
-Kugel / Sphere: Volumen / Volume	\(V = \dfrac{4}{3} \cdot \pi \cdot r^3\)
-Kugel / Sphere: Oberfläche / Surface area	\(O = 4 \cdot \pi \cdot r^2\)
-Drehzylinder / Cylinder: Volumen / Volume	\(V = \pi \cdot r^2 \cdot h\)
-Drehkegel / Cone: Volumen / Volume	\(V = \dfrac{1}{3} \cdot \pi \cdot r^2 \cdot h\)
-Drehkegel / Cone: Mantellinie / Slant height	\(s = \sqrt{h^2 + r^2}\)
-Pyramide / Pyramid: Volumen / Volume	\(V = \dfrac{G \cdot h}{3}\)
+Kugel / Sphere: Wie berechnet man das Volumen? / How do you calculate the volume?	\(V = \dfrac{4}{3} \cdot \pi \cdot r^3\)	3b7dda59
+Kugel / Sphere: Wie berechnet man die Oberfläche? / How do you calculate the surface area?	\(O = 4 \cdot \pi \cdot r^2\)	6994eece
+Drehzylinder / Cylinder: Wie berechnet man das Volumen? / How do you calculate the volume?	\(V = \pi \cdot r^2 \cdot h\)	e0388200
+Drehkegel / Cone: Wie berechnet man das Volumen? / How do you calculate the volume?	\(V = \dfrac{1}{3} \cdot \pi \cdot r^2 \cdot h\)	d311803b
+Drehkegel / Cone: Wie berechnet man die Mantellinie? / How do you calculate the slant height?	\(s = \sqrt{h^2 + r^2}\)	4cfea8de
+Pyramide / Pyramid: Wie berechnet man das Volumen? / How do you calculate the volume?	\(V = \dfrac{G \cdot h}{3}\)	ae7177fa

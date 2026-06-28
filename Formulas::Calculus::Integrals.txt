@@ -1,19 +1,19 @@
-Unbestimmtes Integral / Indefinite Integral	\(\displaystyle\int f(x)\,dx = F(x) + C\) &nbsp;&nbsp; mit / with \(F' = f\)
-Bestimmtes Integral / Definite Integral	\(\displaystyle\int_a^b f(x)\,dx = F(x)\Big|_a^b = F(b) - F(a)\)
-Konstante Funktion / Constant Function: Stammfunktion / Antiderivative of \(f(x) = k\)	\(F(x) = k \cdot x\)
-Potenzfunktion / Power Function: Stammfunktion / Antiderivative of \(f(x) = x^q\)	\(F(x) = \dfrac{x^{q+1}}{q+1}\) &nbsp;&nbsp; für / for \(q \neq -1\)<br>\(F(x) = \ln(|x|)\) &nbsp;&nbsp; für / for \(q = -1\)
-Natürliche Exponentialfunktion / Natural Exponential Function: Stammfunktion / Antiderivative of \(f(x) = e^x\)	\(F(x) = e^x\)
-Allgemeine Exponentialfunktion / General Exponential Function: Stammfunktion / Antiderivative of \(f(x) = a^x\)	\(F(x) = \dfrac{a^x}{\ln(a)}\)
-Natürlicher Logarithmus / Natural Logarithm: Stammfunktion / Antiderivative of \(f(x) = \ln(x)\)	\(F(x) = x \cdot \ln(x) - x\)
-Allgemeiner Logarithmus / General Logarithm: Stammfunktion / Antiderivative of \(f(x) = \log_a(x)\)	\(F(x) = \dfrac{1}{\ln(a)} \cdot (x \cdot \ln(x) - x)\)
-Sinusfunktion / Sine Function: Stammfunktion / Antiderivative of \(f(x) = \sin(x)\)	\(F(x) = -\cos(x)\)
-Kosinusfunktion / Cosine Function: Stammfunktion / Antiderivative of \(f(x) = \cos(x)\)	\(F(x) = \sin(x)\)
-Tangensfunktion / Tangent Function: Stammfunktion / Antiderivative of \(f(x) = \tan(x)\)	\(F(x) = -\ln(|\cos(x)|)\)
-Integrationsmethode – lineare Substitution / Integration by Linear Substitution	\(\displaystyle\int f(a \cdot x + b)\,dx = \dfrac{F(a \cdot x + b)}{a} + C\)
-Volumen von Rotationskörpern / Volume of Solids of Revolution: Rotation um die x-Achse / Rotation about the x-axis	\(V_x = \pi \cdot \displaystyle\int_a^b y^2\,dx\) &nbsp;&nbsp; \((a \leq x \leq b)\)
-Volumen von Rotationskörpern / Volume of Solids of Revolution: Rotation um die y-Achse / Rotation about the y-axis	\(V_y = \pi \cdot \displaystyle\int_c^d x^2\,dy\) &nbsp;&nbsp; \((c \leq y \leq d)\)
-Bogenlänge / Arc Length: Bogenlänge \(s\) des Graphen einer Funktion \(f\) im Intervall \([a; b]\) / Arc length \(s\) of the graph of a function \(f\) on \([a, b]\)	\(s = \displaystyle\int_a^b \sqrt{1 + (f'(x))^2}\,dx\)
-Linearer Mittelwert / Linear Mean Value: Linearer Mittelwert \(m\) einer Funktion \(f\) im Intervall \([a; b]\) / Linear mean \(m\) of a function \(f\) on \([a, b]\)	\(m = \dfrac{1}{b - a} \cdot \displaystyle\int_a^b f(x)\,dx\)
-Stammfunktion / Antiderivative of \(f(x) = \sqrt{x}\)	\(F(x) = \dfrac{2}{3} x^{3/2}\)
-Stammfunktion / Antiderivative of \(f(x) = \dfrac{1}{x^2}\)	\(F(x) = -\dfrac{1}{x}\)
-Partielle Integration / Integration by Parts	\(\displaystyle\int u\,dv = u \cdot v - \displaystyle\int v\,du\)
+Unbestimmtes Integral / Indefinite Integral: Wie lautet die allgemeine Form? / What is the general form?	\(\displaystyle\int f(x)\,dx = F(x) + C\)    mit / with \(F' = f\)	63b1fb35
+Bestimmtes Integral / Definite Integral: Wie berechnet man \(\displaystyle\int_a^b f(x)\,dx\)? / How do you evaluate \(\displaystyle\int_a^b f(x)\,dx\)?	\(\displaystyle\int_a^b f(x)\,dx = F(x)\Big|_a^b = F(b) - F(a)\)	b187377f
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = k\)? / What is the antiderivative of \(f(x) = k\)? (Konstante / constant)	\(F(x) = k \cdot x\)	f18bcce0
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = x^q\)? / What is the antiderivative of \(f(x) = x^q\)? (Potenzfunktion / power function)	\(F(x) = \dfrac{x^{q+1}}{q+1}\)    für / for \(q \neq -1\)<br>\(F(x) = \ln(|x|)\)    für / for \(q = -1\)	4ed3a8f4
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = e^x\)? / What is the antiderivative of \(f(x) = e^x\)?	\(F(x) = e^x\)	d127d86d
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = a^x\)? / What is the antiderivative of \(f(x) = a^x\)? (allgemeine Exponentialfunktion / general exponential)	\(F(x) = \dfrac{a^x}{\ln(a)}\)	5d0acd3e
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = \ln(x)\)? / What is the antiderivative of \(f(x) = \ln(x)\)?	\(F(x) = x \cdot \ln(x) - x\)	caf2f691
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = \log_a(x)\)? / What is the antiderivative of \(f(x) = \log_a(x)\)? (allgemeiner Logarithmus / general logarithm)	\(F(x) = \dfrac{1}{\ln(a)} \cdot (x \cdot \ln(x) - x)\)	11660d70
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = \sin(x)\)? / What is the antiderivative of \(f(x) = \sin(x)\)?	\(F(x) = -\cos(x)\)	481ac126
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = \cos(x)\)? / What is the antiderivative of \(f(x) = \cos(x)\)?	\(F(x) = \sin(x)\)	1a85fef2
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = \tan(x)\)? / What is the antiderivative of \(f(x) = \tan(x)\)?	\(F(x) = -\ln(|\cos(x)|)\)	b72c318d
+Lineare Substitution / Integration by Linear Substitution: Wie integriert man \(f(a \cdot x + b)\)? / How do you integrate \(f(a \cdot x + b)\)?	\(\displaystyle\int f(a \cdot x + b)\,dx = \dfrac{F(a \cdot x + b)}{a} + C\)	c3ca4886
+Rotationsvolumen / Volume of Solids of Revolution: Wie berechnet man das Volumen bei Rotation um die x-Achse? / How do you calculate the volume when rotating about the x-axis?	\(V_x = \pi \cdot \displaystyle\int_a^b y^2\,dx\)    \((a \leq x \leq b)\)	6334110e
+Rotationsvolumen / Volume of Solids of Revolution: Wie berechnet man das Volumen bei Rotation um die y-Achse? / How do you calculate the volume when rotating about the y-axis?	\(V_y = \pi \cdot \displaystyle\int_c^d x^2\,dy\)    \((c \leq y \leq d)\)	8874c0cf
+Bogenlänge / Arc Length: Wie berechnet man die Bogenlänge eines Funktionsgraphen auf \([a, b]\)? / How do you calculate the arc length of a function's graph on \([a, b]\)?	\(s = \displaystyle\int_a^b \sqrt{1 + (f'(x))^2}\,dx\)	eadfac4d
+Linearer Mittelwert / Linear Mean Value: Wie berechnet man den linearen Mittelwert einer Funktion auf \([a, b]\)? / How do you calculate the linear mean of a function on \([a, b]\)?	\(m = \dfrac{1}{b - a} \cdot \displaystyle\int_a^b f(x)\,dx\)	98a43960
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = \sqrt{x}\)? / What is the antiderivative of \(f(x) = \sqrt{x}\)?	\(F(x) = \dfrac{2}{3} x^{3/2}\)	2cf9609e
+Stammfunktion / Antiderivative: Was ist die Stammfunktion von \(f(x) = \dfrac{1}{x^2}\)? / What is the antiderivative of \(f(x) = \dfrac{1}{x^2}\)?	\(F(x) = -\dfrac{1}{x}\)	5633d387
+Partielle Integration / Integration by Parts: Wie lautet die Formel? / What is the formula?	\(\displaystyle\int u\,dv = u \cdot v - \displaystyle\int v\,du\)	be447ce9

@@ -1,24 +1,24 @@
-Konstante Funktion / Constant Function: Ableitung / Derivative of \(f(x) = k\)	\(f'(x) = 0\)
-Potenzfunktion / Power Function: Ableitung / Derivative of \(f(x) = x^q\)	\(f'(x) = q \cdot x^{q-1}\)
-Natürliche Exponentialfunktion / Natural Exponential Function: Ableitung / Derivative of \(f(x) = e^x\)	\(f'(x) = e^x\)
-Allgemeine Exponentialfunktion / General Exponential Function: Ableitung / Derivative of \(f(x) = a^x\)	\(f'(x) = \ln(a) \cdot a^x\)
-Natürlicher Logarithmus / Natural Logarithm: Ableitung / Derivative of \(f(x) = \ln(x)\)	\(f'(x) = \dfrac{1}{x}\)
-Allgemeiner Logarithmus / General Logarithm: Ableitung / Derivative of \(f(x) = \log_a(x)\)	\(f'(x) = \dfrac{1}{x \cdot \ln(a)}\)
-Sinusfunktion / Sine Function: Ableitung / Derivative of \(f(x) = \sin(x)\)	\(f'(x) = \cos(x)\)
-Kosinusfunktion / Cosine Function: Ableitung / Derivative of \(f(x) = \cos(x)\)	\(f'(x) = -\sin(x)\)
-Tangensfunktion / Tangent Function: Ableitung / Derivative of \(f(x) = \tan(x)\)	\(f'(x) = 1 + \tan^2(x) = \dfrac{1}{\cos^2(x)}\)
-Faktorregel / Constant Factor Rule	\((k \cdot f)' = k \cdot f'\)
-Summenregel / Sum Rule	\((f \pm g)' = f' \pm g'\)
-Produktregel / Product Rule	\((f \cdot g)' = f' \cdot g + f \cdot g'\)
-Quotientenregel / Quotient Rule	\(\left(\dfrac{f}{g}\right)' = \dfrac{f' \cdot g - f \cdot g'}{g^2}\) &nbsp;&nbsp; mit / with \(g(x) \neq 0\)
-Kettenregel / Chain Rule	\(h(x) = f(g(x)) \Rightarrow h'(x) = f'(g(x)) \cdot g'(x)\)
-Wurzelfunktion / Square Root Function: Ableitung / Derivative of \(f(x) = \sqrt{x}\)	\(f'(x) = \dfrac{1}{2\sqrt{x}}\)
-Kehrwertfunktion / Reciprocal Function: Ableitung / Derivative of \(f(x) = \dfrac{1}{x}\)	\(f'(x) = -\dfrac{1}{x^2}\)
-Ableitung / Derivative of \(f(x) = \dfrac{1}{x^2}\)	\(f'(x) = -\dfrac{2}{x^3}\)
-Ableitung / Derivative of \(f(x) = e^{k \cdot x}\)	\(f'(x) = k \cdot e^{k \cdot x}\)
-Ableitung / Derivative of \(f(x) = \ln(k \cdot x)\)	\(f'(x) = \dfrac{1}{x}\)
-Ableitung / Derivative of \(f(x) = \sin(k \cdot x)\)	\(f'(x) = k \cdot \cos(k \cdot x)\)
-Ableitung / Derivative of \(f(x) = \cos(k \cdot x)\)	\(f'(x) = -k \cdot \sin(k \cdot x)\)
-Regel von L'Hôpital / L'Hôpital's Rule	Wenn / If \(\lim_{x \to a} f(x) = \lim_{x \to a} g(x) = 0\) oder / or \(\pm\infty\):<br>\(\lim_{x \to a} \dfrac{f(x)}{g(x)} = \lim_{x \to a} \dfrac{f'(x)}{g'(x)}\)
-Wichtiger Grenzwert / Important Limit: \(\lim_{x \to 0} \dfrac{\sin(x)}{x}\)	\(\lim_{x \to 0} \dfrac{\sin(x)}{x} = 1\)
-Wichtiger Grenzwert / Important Limit: \(\lim_{n \to \infty} \left(1 + \dfrac{1}{n}\right)^n\)	\(\lim_{n \to \infty} \left(1 + \dfrac{1}{n}\right)^n = e\)
+Ableitung / Derivative: Was ist die Ableitung einer Konstanten \(f(x) = k\)? / What is the derivative of a constant \(f(x) = k\)?	\(f'(x) = 0\)	88ced0e8
+Ableitung / Derivative: Was ist die Ableitung der Potenzfunktion \(f(x) = x^q\)? / What is the derivative of the power function \(f(x) = x^q\)?	\(f'(x) = q \cdot x^{q-1}\)	b775fd75
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = e^x\)? / What is the derivative of \(f(x) = e^x\)?	\(f'(x) = e^x\)	97c4dd6f
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = a^x\)? / What is the derivative of \(f(x) = a^x\)? (allgemeine Exponentialfunktion / general exponential)	\(f'(x) = \ln(a) \cdot a^x\)	c36b3b33
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \ln(x)\)? / What is the derivative of \(f(x) = \ln(x)\)?	\(f'(x) = \dfrac{1}{x}\)	89bee343
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \log_a(x)\)? / What is the derivative of \(f(x) = \log_a(x)\)? (allgemeiner Logarithmus / general logarithm)	\(f'(x) = \dfrac{1}{x \cdot \ln(a)}\)	9792ff4f
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \sin(x)\)? / What is the derivative of \(f(x) = \sin(x)\)?	\(f'(x) = \cos(x)\)	a03481b1
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \cos(x)\)? / What is the derivative of \(f(x) = \cos(x)\)?	\(f'(x) = -\sin(x)\)	44ae5f4b
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \tan(x)\)? / What is the derivative of \(f(x) = \tan(x)\)?	\(f'(x) = 1 + \tan^2(x) = \dfrac{1}{\cos^2(x)}\)	a333c9e0
+Faktorregel / Constant Factor Rule (Ableitungen / Derivatives): Wie leitet man \(k \cdot f(x)\) ab? / How do you differentiate \(k \cdot f(x)\)?	\((k \cdot f)' = k \cdot f'\)	6f6ceef7
+Summenregel / Sum Rule (Ableitungen / Derivatives): Wie leitet man \(f(x) \pm g(x)\) ab? / How do you differentiate \(f(x) \pm g(x)\)?	\((f \pm g)' = f' \pm g'\)	663fece7
+Produktregel / Product Rule (Ableitungen / Derivatives): Wie leitet man \(f(x) \cdot g(x)\) ab? / How do you differentiate \(f(x) \cdot g(x)\)?	\((f \cdot g)' = f' \cdot g + f \cdot g'\)	5dd402a5
+Quotientenregel / Quotient Rule (Ableitungen / Derivatives): Wie leitet man \(\dfrac{f(x)}{g(x)}\) ab? / How do you differentiate \(\dfrac{f(x)}{g(x)}\)?	\(\left(\dfrac{f}{g}\right)' = \dfrac{f' \cdot g - f \cdot g'}{g^2}\)    mit / with \(g(x) \neq 0\)	faf9ac1a
+Kettenregel / Chain Rule (Ableitungen / Derivatives): Wie leitet man eine verkettete Funktion \(f(g(x))\) ab? / How do you differentiate a composite function \(f(g(x))\)?	\(h(x) = f(g(x)) \Rightarrow h'(x) = f'(g(x)) \cdot g'(x)\)	7a881064
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \sqrt{x}\)? / What is the derivative of \(f(x) = \sqrt{x}\)? (Wurzelfunktion / square root)	\(f'(x) = \dfrac{1}{2\sqrt{x}}\)	944f4270
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \dfrac{1}{x}\)? / What is the derivative of \(f(x) = \dfrac{1}{x}\)? (Kehrwertfunktion / reciprocal)	\(f'(x) = -\dfrac{1}{x^2}\)	8af19425
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \dfrac{1}{x^2}\)? / What is the derivative of \(f(x) = \dfrac{1}{x^2}\)?	\(f'(x) = -\dfrac{2}{x^3}\)	42cdb4c5
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = e^{k \cdot x}\)? / What is the derivative of \(f(x) = e^{k \cdot x}\)?	\(f'(x) = k \cdot e^{k \cdot x}\)	dbd53719
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \ln(k \cdot x)\)? / What is the derivative of \(f(x) = \ln(k \cdot x)\)?	\(f'(x) = \dfrac{1}{x}\)	8ec87c86
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \sin(k \cdot x)\)? / What is the derivative of \(f(x) = \sin(k \cdot x)\)?	\(f'(x) = k \cdot \cos(k \cdot x)\)	39c8267c
+Ableitung / Derivative: Was ist die Ableitung von \(f(x) = \cos(k \cdot x)\)? / What is the derivative of \(f(x) = \cos(k \cdot x)\)?	\(f'(x) = -k \cdot \sin(k \cdot x)\)	3b7f97f5
+Regel von L'Hôpital / L'Hôpital's Rule: Wie berechnet man Grenzwerte der Form \(\dfrac{0}{0}\) oder \(\dfrac{\infty}{\infty}\)? / How do you evaluate limits of the form \(\dfrac{0}{0}\) or \(\dfrac{\infty}{\infty}\)?	Wenn / If \(\lim_{x \to a} f(x) = \lim_{x \to a} g(x) = 0\) oder / or \(\pm\infty\):<br>\(\lim_{x \to a} \dfrac{f(x)}{g(x)} = \lim_{x \to a} \dfrac{f'(x)}{g'(x)}\)	707e7ffb
+Wichtiger Grenzwert / Important Limit: Was ist \(\lim_{x \to 0} \dfrac{\sin(x)}{x}\)?	\(\lim_{x \to 0} \dfrac{\sin(x)}{x} = 1\)	7084c497
+Wichtiger Grenzwert / Important Limit: Was ist \(\lim_{n \to \infty} \left(1 + \dfrac{1}{n}\right)^n\)?	\(\lim_{n \to \infty} \left(1 + \dfrac{1}{n}\right)^n = e\)	30a180fd

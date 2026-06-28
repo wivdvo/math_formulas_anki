@@ -1,13 +1,13 @@
-Fakultät / Factorial	\(n! = n \cdot (n-1) \cdot \ldots \cdot 1\) &nbsp;&nbsp;&nbsp; \(0! = 1\) &nbsp;&nbsp;&nbsp; \(1! = 1\)
-Binomialkoeffizient / Binomial Coefficient	\(\dbinom{n}{k} = \dfrac{n!}{k! \cdot (n-k)!}\)
-Laplace-Wahrscheinlichkeit / Laplace Probability	\(P(A) = \dfrac{\text{Anzahl der günstigen Ausgänge / favourable outcomes}}{\text{Anzahl der möglichen Ausgänge / possible outcomes}}\)
-Gegenereignis / Complement Rule	\(P(\bar{A}) = 1 - P(A)\)
-Multiplikationsregel / Multiplication Rule (allgemein / general)	\(P(A \cap B) = P(A) \cdot P(B|A) = P(B) \cdot P(A|B)\)
-Multiplikationsregel / Multiplication Rule (unabhängig / independent)	\(P(A \cap B) = P(A) \cdot P(B)\) &nbsp;&nbsp; wenn / if \(A\) und / and \(B\) stochastisch unabhängig / independent
-Additionsregel / Addition Rule (allgemein / general)	\(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)
-Additionsregel / Addition Rule (unvereinbar / mutually exclusive)	\(P(A \cup B) = P(A) + P(B)\) &nbsp;&nbsp; wenn / if \(A\) und / and \(B\) unvereinbar / mutually exclusive
-Bedingte Wahrscheinlichkeit / Conditional Probability	\(P(A|B) = \dfrac{P(A \cap B)}{P(B)}\)
-Satz von Bayes / Bayes' Theorem	\(P(A|B) = \dfrac{P(A) \cdot P(B|A)}{P(B)} = \dfrac{P(A) \cdot P(B|A)}{P(A) \cdot P(B|A) + P(\bar{A}) \cdot P(B|\bar{A})}\)
-Erwartungswert / Expected Value einer diskreten Zufallsvariablen / of a discrete random variable	\(\mu = E(X) = \displaystyle\sum_{i=1}^{n} x_i \cdot P(X = x_i)\)
-Varianz / Variance einer diskreten Zufallsvariablen / of a discrete random variable	\(\sigma^2 = V(X) = \displaystyle\sum_{i=1}^{n} (x_i - \mu)^2 \cdot P(X = x_i)\)
-Standardabweichung / Standard Deviation einer Zufallsvariablen / of a random variable	\(\sigma = \sqrt{V(X)}\)
+Fakultät / Factorial: Wie ist \(n!\) definiert? / How is \(n!\) defined?	\(n! = n \cdot (n-1) \cdot \ldots \cdot 1\)     \(0! = 1\)     \(1! = 1\)	b2843b61
+Binomialkoeffizient / Binomial Coefficient: Wie berechnet man \(\dbinom{n}{k}\)? / How do you calculate \(\dbinom{n}{k}\)?	\(\dbinom{n}{k} = \dfrac{n!}{k! \cdot (n-k)!}\)	48b4f909
+Laplace-Wahrscheinlichkeit / Laplace Probability: Wie berechnet man die Wahrscheinlichkeit bei Gleichverteilung? / How do you calculate probability with equally likely outcomes?	\(P(A) = \dfrac{\text{Anzahl der günstigen Ausgänge / favourable outcomes}}{\text{Anzahl der möglichen Ausgänge / possible outcomes}}\)	257d489c
+Gegenereignis / Complement Rule: Wie berechnet man \(P(\bar{A})\)? / How do you calculate \(P(\bar{A})\)?	\(P(\bar{A}) = 1 - P(A)\)	2fd51975
+Multiplikationsregel / Multiplication Rule (allgemein / general): Wie berechnet man \(P(A \cap B)\) für abhängige Ereignisse? / How do you calculate \(P(A \cap B)\) for dependent events?	\(P(A \cap B) = P(A) \cdot P(B|A) = P(B) \cdot P(A|B)\)	41ef0a85
+Multiplikationsregel / Multiplication Rule (unabhängig / independent): Wie berechnet man \(P(A \cap B)\) für unabhängige Ereignisse? / How do you calculate \(P(A \cap B)\) for independent events?	\(P(A \cap B) = P(A) \cdot P(B)\)    wenn / if \(A\) und / and \(B\) stochastisch unabhängig / independent	ec90c8f0
+Additionsregel / Addition Rule (allgemein / general): Wie berechnet man \(P(A \cup B)\)? / How do you calculate \(P(A \cup B)\)?	\(P(A \cup B) = P(A) + P(B) - P(A \cap B)\)	6a77b91f
+Additionsregel / Addition Rule (unvereinbar / mutually exclusive): Wie berechnet man \(P(A \cup B)\) für unvereinbare Ereignisse? / How do you calculate \(P(A \cup B)\) for mutually exclusive events?	\(P(A \cup B) = P(A) + P(B)\)    wenn / if \(A\) und / and \(B\) unvereinbar / mutually exclusive	618c9e5a
+Bedingte Wahrscheinlichkeit / Conditional Probability: Wie berechnet man \(P(A|B)\)? / How do you calculate \(P(A|B)\)?	\(P(A|B) = \dfrac{P(A \cap B)}{P(B)}\)	0c48f657
+Satz von Bayes / Bayes' Theorem: Wie berechnet man \(P(A|B)\) mithilfe von \(P(B|A)\)? / How do you calculate \(P(A|B)\) using \(P(B|A)\)?	\(P(A|B) = \dfrac{P(A) \cdot P(B|A)}{P(B)} = \dfrac{P(A) \cdot P(B|A)}{P(A) \cdot P(B|A) + P(\bar{A}) \cdot P(B|\bar{A})}\)	4cd45772
+Erwartungswert / Expected Value: Wie berechnet man den Erwartungswert einer diskreten Zufallsvariablen? / How do you calculate the expected value of a discrete random variable?	\(\mu = E(X) = \displaystyle\sum_{i=1}^{n} x_i \cdot P(X = x_i)\)	592e1163
+Varianz / Variance: Wie berechnet man die Varianz einer diskreten Zufallsvariablen? / How do you calculate the variance of a discrete random variable?	\(\sigma^2 = V(X) = \displaystyle\sum_{i=1}^{n} (x_i - \mu)^2 \cdot P(X = x_i)\)	38d6a4f4
+Standardabweichung / Standard Deviation: Wie berechnet man die Standardabweichung aus der Varianz? / How do you calculate the standard deviation from the variance?	\(\sigma = \sqrt{V(X)}\)	649a679f

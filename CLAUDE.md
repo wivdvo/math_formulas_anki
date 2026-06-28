@@ -2,7 +2,9 @@
 
 ## File Format
 
-- Tab-separated `.txt` files: `front<TAB>back` per line.
+- Tab-separated `.txt` files: `front<TAB>back<TAB>id` per line.
+- Each card has a stable 8-character hex ID (third column). This preserves study progress when the front or back is edited.
+- When adding new cards, generate a random 8-char hex ID (e.g. `a3f1b2c4`).
 - Use nested decks via `::` in the filename (e.g. `Formulas::Calculus::Derivatives.txt`).
 - One file per subdeck.
 
@@ -37,5 +39,11 @@
 - Use LaTeX/MathJax for all mathematical expressions.
 - Inline math: `\( ... \)`
 - Use `\dfrac` for fractions and `\displaystyle` for integrals/sums to keep them readable.
-- Use `&nbsp;&nbsp;` to separate conditions from formulas (e.g. "für / for \(q \neq -1\)").
+- Use regular spaces to separate conditions from formulas (e.g. "für / for \(q \neq -1\)"). Do not use `&nbsp;` — Anki renders it as literal text.
 - Use `<br>` for line breaks within a cell when a formula has multiple cases.
+
+## Building the Deck
+
+- Run `.venv/bin/python build_deck.py` to generate `Formulas.apkg` from all `Formulas::*.txt` files.
+- Import `Formulas.apkg` into Anki via File → Import.
+- Rebuild after any card edits by re-running the script.

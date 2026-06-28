@@ -1,6 +1,6 @@
-Arithmetische Folge / Arithmetic Sequence: Differenz / Common Difference \(d\)	\(d = a_{n+1} - a_n\)
-Arithmetische Folge / Arithmetic Sequence: Rekursives Bildungsgesetz / Recursive Formula	\(a_{n+1} = a_n + d\) &nbsp;&nbsp; und Angabe von / and given \(a_1\)
-Arithmetische Folge / Arithmetic Sequence: Explizites Bildungsgesetz / Explicit Formula	\(a_n = a_1 + (n - 1) \cdot d\)
-Geometrische Folge / Geometric Sequence: Quotient / Common Ratio \(q\)	\(q = \dfrac{b_{n+1}}{b_n}\)
-Geometrische Folge / Geometric Sequence: Rekursives Bildungsgesetz / Recursive Formula	\(b_{n+1} = b_n \cdot q\) &nbsp;&nbsp; und Angabe von / and given \(b_1\)
-Geometrische Folge / Geometric Sequence: Explizites Bildungsgesetz / Explicit Formula	\(b_n = b_1 \cdot q^{n-1}\)
+Arithmetische Folge / Arithmetic Sequence: Wie berechnet man die gemeinsame Differenz \(d\)? / How do you calculate the common difference \(d\)?	\(d = a_{n+1} - a_n\)	886d3010
+Arithmetische Folge / Arithmetic Sequence: Wie lautet das rekursive Bildungsgesetz? / What is the recursive formula?	\(a_{n+1} = a_n + d\)    und Angabe von / and given \(a_1\)	7b13e7ea
+Arithmetische Folge / Arithmetic Sequence: Wie lautet das explizite Bildungsgesetz für das \(n\)-te Glied? / What is the explicit formula for the \(n\)-th term?	\(a_n = a_1 + (n - 1) \cdot d\)	f867d596
+Geometrische Folge / Geometric Sequence: Wie berechnet man den gemeinsamen Quotienten \(q\)? / How do you calculate the common ratio \(q\)?	\(q = \dfrac{b_{n+1}}{b_n}\)	dd6784e3
+Geometrische Folge / Geometric Sequence: Wie lautet das rekursive Bildungsgesetz? / What is the recursive formula?	\(b_{n+1} = b_n \cdot q\)    und Angabe von / and given \(b_1\)	5c8fd71d
+Geometrische Folge / Geometric Sequence: Wie lautet das explizite Bildungsgesetz für das \(n\)-te Glied? / What is the explicit formula for the \(n\)-th term?	\(b_n = b_1 \cdot q^{n-1}\)	48e4ee80

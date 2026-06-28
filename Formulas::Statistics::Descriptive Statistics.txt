@@ -1,13 +1,13 @@
-Relative Häufigkeit / Relative Frequency	\(h_i = \dfrac{H_i}{n}\)
-Arithmetisches Mittel / Arithmetic Mean	\(\bar{x} = \dfrac{x_1 + x_2 + \ldots + x_n}{n} = \dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{n} x_i\)
-Gewichtetes arithmetisches Mittel / Weighted Arithmetic Mean	\(\bar{x} = \dfrac{x_1 \cdot H_1 + x_2 \cdot H_2 + \ldots + x_k \cdot H_k}{n} = \dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{k} x_i \cdot H_i\)
-Geometrisches Mittel / Geometric Mean	\(\bar{x}_{\text{geo}} = \sqrt[n]{x_1 \cdot x_2 \cdot \ldots \cdot x_n}\) &nbsp;&nbsp; mit / with \(x_i > 0\)
-Median / Median: \(n\) ungerade / odd	\(\tilde{x} = x_{\left(\frac{n+1}{2}\right)}\)
-Median / Median: \(n\) gerade / even	\(\tilde{x} = \dfrac{1}{2} \cdot \left(x_{\left(\frac{n}{2}\right)} + x_{\left(\frac{n}{2}+1\right)}\right)\)
-Quartile / Quartiles	\(q_1\): 25 % der Werte / of values \(\leq q_1\), 75 % \(\geq q_1\)<br>\(q_2 = \tilde{x}\)<br>\(q_3\): 75 % der Werte / of values \(\leq q_3\), 25 % \(\geq q_3\)
-Empirische Varianz / Empirical Variance (Population)	\(s^2 = \dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2\)
-Empirische Standardabweichung / Empirical Standard Deviation (Population)	\(s = \sqrt{\dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2}\)
-Stichprobenvarianz / Sample Variance	\(s_{n-1}^2 = \dfrac{1}{n-1} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2\)
-Stichproben-Standardabweichung / Sample Standard Deviation	\(s_{n-1} = \sqrt{\dfrac{1}{n-1} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2}\)
-Spannweite / Range	\(x_{\max} - x_{\min}\)
-Interquartilsabstand / Interquartile Range (IQR)	\(q_3 - q_1\)
+Relative Häufigkeit / Relative Frequency: Wie berechnet man die relative Häufigkeit? / How do you calculate the relative frequency?	\(h_i = \dfrac{H_i}{n}\)	d2224fcc
+Arithmetisches Mittel / Arithmetic Mean: Wie berechnet man den Durchschnitt einer Datenreihe? / How do you calculate the average of a data set?	\(\bar{x} = \dfrac{x_1 + x_2 + \ldots + x_n}{n} = \dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{n} x_i\)	6c5a2aed
+Gewichtetes arithmetisches Mittel / Weighted Arithmetic Mean: Wie berechnet man den gewichteten Durchschnitt? / How do you calculate the weighted average?	\(\bar{x} = \dfrac{x_1 \cdot H_1 + x_2 \cdot H_2 + \ldots + x_k \cdot H_k}{n} = \dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{k} x_i \cdot H_i\)	eb700332
+Geometrisches Mittel / Geometric Mean: Wie berechnet man das geometrische Mittel? / How do you calculate the geometric mean?	\(\bar{x}_{\text{geo}} = \sqrt[n]{x_1 \cdot x_2 \cdot \ldots \cdot x_n}\)    mit / with \(x_i > 0\)	2a511788
+Median / Median: Wie bestimmt man den Median bei ungerader Anzahl \(n\)? / How do you find the median when \(n\) is odd?	\(\tilde{x} = x_{\left(\frac{n+1}{2}\right)}\)	d66d701a
+Median / Median: Wie bestimmt man den Median bei gerader Anzahl \(n\)? / How do you find the median when \(n\) is even?	\(\tilde{x} = \dfrac{1}{2} \cdot \left(x_{\left(\frac{n}{2}\right)} + x_{\left(\frac{n}{2}+1\right)}\right)\)	c20d66b4
+Quartile / Quartiles: Was beschreiben \(q_1\), \(q_2\) und \(q_3\)? / What do \(q_1\), \(q_2\), and \(q_3\) describe?	\(q_1\): 25 % der Werte / of values \(\leq q_1\), 75 % \(\geq q_1\)<br>\(q_2 = \tilde{x}\)<br>\(q_3\): 75 % der Werte / of values \(\leq q_3\), 25 % \(\geq q_3\)	f064d2ba
+Empirische Varianz / Empirical Variance (Grundgesamtheit / Population): Wie lautet die Formel? / What is the formula?	\(s^2 = \dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2\)	6231e00d
+Empirische Standardabweichung / Empirical Standard Deviation (Grundgesamtheit / Population): Wie lautet die Formel? / What is the formula?	\(s = \sqrt{\dfrac{1}{n} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2}\)	36ebf76d
+Stichprobenvarianz / Sample Variance: Wie lautet die Formel? Warum teilt man durch \(n-1\)? / What is the formula? Why divide by \(n-1\)?	\(s_{n-1}^2 = \dfrac{1}{n-1} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2\)	f21448b8
+Stichproben-Standardabweichung / Sample Standard Deviation: Wie lautet die Formel? / What is the formula?	\(s_{n-1} = \sqrt{\dfrac{1}{n-1} \cdot \displaystyle\sum_{i=1}^{n} (x_i - \bar{x})^2}\)	156436e2
+Spannweite / Range: Wie berechnet man die Spannweite einer Datenreihe? / How do you calculate the range of a data set?	\(x_{\max} - x_{\min}\)	9c78b4cf
+Interquartilsabstand / Interquartile Range (IQR): Wie berechnet man den IQR? / How do you calculate the IQR?	\(q_3 - q_1\)	41521c81
